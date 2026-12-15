@@ -22,6 +22,7 @@ customer-level analysis
 
 Excel skills: Data cleaning, formulas, PivotTables, PivotCharts,
 slicers, KPI reporting, and dashboard creation.
+
 2. HR Analytics
 Dataset: hr_analytics_dataset_1000_employees(1).xlsx
 
@@ -36,6 +37,7 @@ performance - Training and promotion analysis
 Excel skills: Data validation, handling missing values and
 duplicates, formulas, PivotTables, charts, slicers, and HR dashboard
 reporting.
+
 3. Used Car Analysis
 Dataset: Car_Project_Dataset.xlsx
 Related dataset: Used_Car_Project_Dataset (1).xlsx
@@ -49,6 +51,7 @@ vehicle-age analysis where available - Comparison of vehicle attributes
 
 Excel skills: Data cleaning, sorting and filtering, conditional
 formulas, summary tables, PivotTables, charts, and dashboard reporting.
+
 4. Railway Ticket Analysis
 Dataset: railway ticket.xlsx
 
@@ -61,6 +64,7 @@ cleaning, booking summaries, category comparisons, and visual reporting.
 
 Excel skills: Data cleaning, date and text functions, PivotTables,
 charts, and dashboard preparation.
+
 5. Pharmacy Sales Analysis
 Dataset: Pharmacy_Sales_Analyst_Practice_Dataset.xlsx
 Related dataset: Pharma_PowerBI_Project_Dataset.xlsx
@@ -83,6 +87,7 @@ dataset.
 
 Excel skills: Data preparation, formulas, PivotTables, charts, and
 business reporting.
+
 7. Employee Data Analysis Practice
 Dataset: employees_data_analyst_interview_dataset.xlsx
 
@@ -91,6 +96,7 @@ tasks using an employee dataset.
 
 Excel skills: Sorting, filtering, conditional calculations,
 aggregation, PivotTables, and answering business questions.
+
 8. DAX Practice Dataset
 Dataset: DAX_Student_Practice_Dataset.xlsx
 
@@ -121,6 +127,7 @@ Tools and Skills
   conclusions
 - Power BI (related practice): Data modelling, DAX measures, and
   interactive reports
+
 General Project Workflow
 1. Import the source dataset into Excel.
 2. Review column names, data types, blank cells, and duplicate records.
